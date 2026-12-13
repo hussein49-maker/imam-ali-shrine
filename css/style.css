@@ -652,6 +652,7 @@ body.dark input, body.dark select, body.dark textarea {
 }
 
 @media (min-width: 900px) {
+  .card-grid.mission-grid { grid-template-columns: 1fr 1fr; }
   .menu-button { display: none; }
   .header-buttons { order: 3; margin-left: 1.5rem; }
   .main-nav { margin-left: auto; }
